@@ -1,0 +1,15 @@
+# AWS credentials and private keys
+*.pem
+*.ppk
+.aws/
+credentials
+config
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
