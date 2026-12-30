@@ -22,15 +22,7 @@ The platform is designed around a fictional startup, PixelFrame Pvt Ltd, which r
 - **Phase 3 – IAM:** Implement least-privilege access and EC2 roles.
 - **Phase 4 – CloudWatch:** Configure monitoring, dashboards, and alarms.
 
-## Current Progress
 
-- [x] EC2 instance launched using Amazon Linux 2023.
-- [x] Apache web server installed and configured.
-- [x] Custom PixelFrame webpage deployed.
-- [x] Website successfully accessed through the EC2 public IP.
-- [ ] S3 bucket configuration.
-- [ ] IAM permissions and role configuration.
-- [ ] CloudWatch monitoring and alarms.
 
 ## Architecture
 
